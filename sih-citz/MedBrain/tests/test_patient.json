@@ -1,0 +1,752 @@
+[
+  {
+    "patient_id": "test-001",
+    "name": "Test Patient",
+    "birthDate": "1960-01-01",
+    "gender": "male",
+    "deceasedDateTime": null,
+    "conditions": [
+      {
+        "name": "Hypertension",
+        "clinical_status": "active",
+        "onset_date": "2010-01-01"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Ibuprofen",
+        "code": "310965",
+        "status": "active",
+        "dosage_text": "400mg daily"
+      }
+    ],
+    "allergies": [],
+    "observations": [],
+    "procedures": [],
+    "encounters": [],
+    "immunizations": [],
+    "devices": [],
+    "diagnostic_reports": [],
+    "imaging_studies": [],
+    "clinical_notes": []
+  },
+  {
+    "patient_id": "test-002",
+    "name": "Test Patient 2",
+    "birthDate": "1960-01-01",
+    "gender": "male",
+    "deceasedDateTime": null,
+    "conditions": [
+      {
+        "name": "Hypertension",
+        "clinical_status": "active",
+        "onset_date": "2010-01-01"
+      },
+      {
+        "name": "Atrial Fibrillation",
+        "clinical_status": "active",
+        "onset_date": "2018-06-01"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Warfarin",
+        "status": "active",
+        "dosage_text": "5mg daily"
+      },
+      {
+        "name": "Ibuprofen",
+        "code": "310965",
+        "status": "active",
+        "dosage_text": "400mg daily"
+      }
+    ],
+    "allergies": [],
+    "observations": [],
+    "procedures": [],
+    "encounters": [],
+    "immunizations": [],
+    "devices": [],
+    "diagnostic_reports": [],
+    "imaging_studies": [],
+    "clinical_notes": []
+  },
+  {
+    "patient_id": "test-003",
+    "name": "Test Patient 3",
+    "birthDate": "1955-03-15",
+    "gender": "female",
+    "deceasedDateTime": null,
+    "conditions": [
+      {
+        "name": "High Cholesterol",
+        "clinical_status": "active",
+        "onset_date": "2015-01-01"
+      },
+      {
+        "name": "Bacterial Infection",
+        "clinical_status": "active",
+        "onset_date": "2024-01-01"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Simvastatin",
+        "status": "active",
+        "dosage_text": "40mg daily"
+      },
+      {
+        "name": "Clarithromycin",
+        "status": "active",
+        "dosage_text": "500mg twice daily"
+      }
+    ],
+    "allergies": [],
+    "observations": [],
+    "procedures": [],
+    "encounters": [],
+    "immunizations": [],
+    "devices": [],
+    "diagnostic_reports": [],
+    "imaging_studies": [],
+    "clinical_notes": []
+  },
+  {
+    "patient_id": "test-004",
+    "name": "Test Patient 4",
+    "birthDate": "1962-07-20",
+    "gender": "female",
+    "deceasedDateTime": null,
+    "conditions": [
+      {
+        "name": "Urinary Tract Infection",
+        "clinical_status": "active",
+        "onset_date": "2024-03-01"
+      },
+      {
+        "name": "Infectious Mononucleosis",
+        "clinical_status": "active",
+        "onset_date": "2024-02-20"
+      },
+      {
+        "name": "Atrial Fibrillation",
+        "clinical_status": "active",
+        "onset_date": "2019-05-10"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Amoxicillin",
+        "status": "active",
+        "dosage_text": "500mg three times daily"
+      },
+      {
+        "name": "Warfarin",
+        "status": "active",
+        "dosage_text": "5mg daily"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Penicillin",
+        "criticality": "high",
+        "reactions": [
+          "anaphylaxis",
+          "urticaria"
+        ]
+      }
+    ],
+    "observations": [
+      {
+        "name": "INR",
+        "value": "2.4",
+        "unit": "ratio",
+        "effective_date": "2024-03-05",
+        "categories": [
+          "laboratory"
+        ]
+      },
+      {
+        "name": "Creatinine",
+        "value": "0.9",
+        "unit": "mg/dL",
+        "effective_date": "2024-03-05",
+        "categories": [
+          "laboratory"
+        ]
+      }
+    ],
+    "procedures": [],
+    "encounters": [],
+    "immunizations": [],
+    "devices": [],
+    "diagnostic_reports": [],
+    "imaging_studies": [],
+    "clinical_notes": []
+  },
+  {
+    "patient_id": "test-005",
+    "name": "Test Patient 5",
+    "birthDate": "1948-11-03",
+    "gender": "male",
+    "deceasedDateTime": null,
+    "conditions": [
+      {
+        "name": "Type 2 Diabetes",
+        "clinical_status": "active",
+        "onset_date": "2010-06-01"
+      },
+      {
+        "name": "Chronic Kidney Disease Stage 3",
+        "clinical_status": "active",
+        "onset_date": "2018-03-15"
+      },
+      {
+        "name": "Heart Failure",
+        "clinical_status": "active",
+        "onset_date": "2020-09-10"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Metformin",
+        "status": "active",
+        "dosage_text": "1000mg twice daily"
+      },
+      {
+        "name": "Ibuprofen",
+        "status": "active",
+        "dosage_text": "400mg three times daily"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Sulfonamides",
+        "criticality": "high",
+        "reactions": [
+          "Stevens-Johnson syndrome",
+          "rash"
+        ]
+      }
+    ],
+    "observations": [
+      {
+        "name": "eGFR",
+        "value": "38",
+        "unit": "mL/min/1.73m2",
+        "effective_date": "2024-03-01",
+        "categories": [
+          "laboratory"
+        ]
+      },
+      {
+        "name": "Creatinine",
+        "value": "2.1",
+        "unit": "mg/dL",
+        "effective_date": "2024-03-01",
+        "categories": [
+          "laboratory"
+        ]
+      },
+      {
+        "name": "Potassium",
+        "value": "5.1",
+        "unit": "mEq/L",
+        "effective_date": "2024-03-01",
+        "categories": [
+          "laboratory"
+        ]
+      }
+    ],
+    "procedures": [],
+    "encounters": [],
+    "immunizations": [],
+    "devices": [],
+    "diagnostic_reports": [],
+    "imaging_studies": [],
+    "clinical_notes": []
+  },
+  {
+    "patient_id": "test-006",
+    "name": "Test Patient 6",
+    "birthDate": "1955-04-20",
+    "gender": "female",
+    "deceasedDateTime": null,
+    "conditions": [
+      {
+        "name": "Asthma",
+        "clinical_status": "active",
+        "onset_date": "1998-03-10"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Propranolol",
+        "status": "active",
+        "dosage_text": "40mg twice daily"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Penicillin",
+        "criticality": "high",
+        "reactions": [
+          "anaphylaxis",
+          "urticaria"
+        ]
+      }
+    ],
+    "observations": [],
+    "procedures": [],
+    "encounters": [],
+    "immunizations": [],
+    "devices": [],
+    "diagnostic_reports": [],
+    "imaging_studies": [],
+    "clinical_notes": []
+  },
+  {
+    "patient_id": "test-007",
+    "name": "Test Patient 7",
+    "birthDate": "1960-08-15",
+    "gender": "male",
+    "deceasedDateTime": null,
+    "conditions": [
+      {
+        "name": "Hypertension",
+        "clinical_status": "active",
+        "onset_date": "2015-01-10"
+      },
+      {
+        "name": "Chronic Kidney Disease Stage 3",
+        "clinical_status": "active",
+        "onset_date": "2019-06-20"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Lisinopril",
+        "status": "active",
+        "dosage_text": "10mg once daily"
+      },
+      {
+        "name": "Amoxicillin",
+        "status": "active",
+        "dosage_text": "500mg three times daily"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Penicillin",
+        "criticality": "high",
+        "reactions": [
+          "anaphylaxis",
+          "angioedema"
+        ]
+      }
+    ],
+    "observations": [
+      {
+        "name": "eGFR",
+        "value": "35",
+        "unit": "mL/min/1.73m2",
+        "effective_date": "2024-01-15",
+        "categories": [
+          "laboratory"
+        ]
+      },
+      {
+        "name": "Potassium",
+        "value": "5.4",
+        "unit": "mEq/L",
+        "effective_date": "2024-01-15",
+        "categories": [
+          "laboratory"
+        ]
+      },
+      {
+        "name": "Creatinine",
+        "value": "2.3",
+        "unit": "mg/dL",
+        "effective_date": "2024-01-15",
+        "categories": [
+          "laboratory"
+        ]
+      }
+    ],
+    "procedures": [],
+    "encounters": [],
+    "immunizations": [],
+    "devices": [],
+    "diagnostic_reports": [],
+    "imaging_studies": [],
+    "clinical_notes": []
+  },
+  {
+    "patient_id": "test-008",
+    "name": "Youssef Benali",
+    "birthDate": "1958-04-12",
+    "gender": "male",
+    "deceasedDateTime": null,
+    "conditions": [
+      {
+        "name": "Type 2 Diabetes",
+        "clinical_status": "active",
+        "onset_date": "2012-03-10"
+      },
+      {
+        "name": "Hypertension",
+        "clinical_status": "active",
+        "onset_date": "2014-07-01"
+      },
+      {
+        "name": "Bacterial Infection",
+        "clinical_status": "active",
+        "onset_date": "2024-03-15"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Glucophage 1000mg",
+        "status": "active",
+        "dosage_text": "1000mg deux fois par jour"
+      },
+      {
+        "name": "Flagyl 500mg",
+        "status": "active",
+        "dosage_text": "500mg trois fois par jour"
+      }
+    ],
+    "allergies": [],
+    "observations": [
+      {
+        "name": "Glycémie à jeun",
+        "value": "1.85",
+        "unit": "g/L",
+        "effective_date": "2024-03-10",
+        "categories": [
+          "laboratory"
+        ]
+      },
+      {
+        "name": "Creatinine",
+        "value": "1.1",
+        "unit": "mg/dL",
+        "effective_date": "2024-03-10",
+        "categories": [
+          "laboratory"
+        ]
+      },
+      {
+        "name": "eGFR",
+        "value": "62",
+        "unit": "mL/min/1.73m2",
+        "effective_date": "2024-03-10",
+        "categories": [
+          "laboratory"
+        ]
+      }
+    ],
+    "procedures": [],
+    "encounters": [],
+    "immunizations": [],
+    "devices": [],
+    "diagnostic_reports": [],
+    "imaging_studies": [],
+    "clinical_notes": []
+  },
+  {
+    "patient_id": "test-009",
+    "name": "Fatima Chakir",
+    "birthDate": "1965-08-22",
+    "gender": "female",
+    "deceasedDateTime": null,
+    "conditions": [
+      {
+        "name": "Atrial Fibrillation",
+        "clinical_status": "active",
+        "onset_date": "2019-03-10"
+      },
+      {
+        "name": "Asthma",
+        "clinical_status": "active",
+        "onset_date": "2005-06-15"
+      },
+      {
+        "name": "Bacterial Infection",
+        "clinical_status": "active",
+        "onset_date": "2024-03-20"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Sintrom 4mg",
+        "status": "active",
+        "dosage_text": "4mg par jour"
+      },
+      {
+        "name": "Aspirine 100mg",
+        "status": "active",
+        "dosage_text": "100mg par jour"
+      },
+      {
+        "name": "Clamoxyl 500mg",
+        "status": "active",
+        "dosage_text": "500mg trois fois par jour"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Penicillin",
+        "criticality": "high",
+        "reactions": [
+          "anaphylaxis",
+          "urticaria"
+        ]
+      }
+    ],
+    "observations": [
+      {
+        "name": "INR",
+        "value": "2.8",
+        "unit": "ratio",
+        "effective_date": "2024-03-18",
+        "categories": [
+          "laboratory"
+        ]
+      },
+      {
+        "name": "Creatinine",
+        "value": "0.9",
+        "unit": "mg/dL",
+        "effective_date": "2024-03-18",
+        "categories": [
+          "laboratory"
+        ]
+      }
+    ],
+    "procedures": [],
+    "encounters": [],
+    "immunizations": [],
+    "devices": [],
+    "diagnostic_reports": [],
+    "imaging_studies": [],
+    "clinical_notes": []
+  },
+  {
+    "patient_id": "ALRT-772",
+    "name": "Omar El Amrani",
+    "birthDate": "1958-11-03",
+    "gender": "male",
+    "deceasedDateTime": null,
+    "conditions": [
+      {
+        "name": "Hypertension Artérielle",
+        "clinical_status": "active",
+        "onset_date": "2015-02-10"
+      },
+      {
+        "name": "Insuffisance Cardiaque Congestive",
+        "clinical_status": "active",
+        "onset_date": "2022-11-20"
+      },
+      {
+        "name": "Infection Urinaire",
+        "clinical_status": "active",
+        "onset_date": "2024-04-10"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Spironolactone 25mg",
+        "status": "active",
+        "dosage_text": "25mg une fois par jour"
+      },
+      {
+        "name": "Bactrim Forte (Sulfaméthoxazole/Triméthoprime)",
+        "status": "active",
+        "dosage_text": "800mg/160mg deux fois par jour"
+      },
+      {
+        "name": "Lisinopril 10mg",
+        "status": "active",
+        "dosage_text": "10mg par jour"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "Sulfamides (Sulfonamides)",
+        "criticality": "high",
+        "reactions": [
+          "Stevens-Johnson Syndrome",
+          "Angioedema"
+        ]
+      }
+    ],
+    "observations": [
+      {
+        "name": "Potassium (K+)",
+        "value": "6.2",
+        "unit": "mmol/L",
+        "effective_date": "2024-04-12",
+        "categories": [
+          "laboratory"
+        ]
+      },
+      {
+        "name": "Créatinine",
+        "value": "2.1",
+        "unit": "mg/dL",
+        "effective_date": "2024-04-12",
+        "categories": [
+          "laboratory"
+        ]
+      }
+    ],
+    "procedures": [],
+    "encounters": [],
+    "immunizations": [],
+    "devices": [],
+    "diagnostic_reports": [],
+    "imaging_studies": [],
+    "clinical_notes": []
+  },
+  {
+    "patient_id": "ALRT-998",
+    "name": "Jean-Pierre Durand",
+    "birthDate": "1952-05-14",
+    "gender": "male",
+    "deceasedDateTime": null,
+    "conditions": [
+      {
+        "name": "Insuffisance Cardiaque",
+        "clinical_status": "active",
+        "onset_date": "2020-11-05"
+      },
+      {
+        "name": "Arthrose Sévère",
+        "clinical_status": "active",
+        "onset_date": "2018-02-12"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Ramipril 5mg",
+        "status": "active",
+        "dosage_text": "5mg par jour"
+      },
+      {
+        "name": "Furosémide 40mg",
+        "status": "active",
+        "dosage_text": "1 comprimé le matin"
+      },
+      {
+        "name": "Diclofénac 75mg",
+        "status": "active",
+        "dosage_text": "75mg deux fois par jour (AINS)"
+      },
+      {
+        "name": "Warfarine 5mg",
+        "status": "active",
+        "dosage_text": "5mg le soir"
+      }
+    ],
+    "allergies": [],
+    "observations": [
+      {
+        "name": "Créatinine sérique",
+        "value": "2.4",
+        "unit": "mg/dL",
+        "effective_date": "2026-04-10",
+        "categories": [
+          "laboratory"
+        ]
+      },
+      {
+        "name": "INR",
+        "value": "4.8",
+        "unit": "ratio",
+        "effective_date": "2026-04-10",
+        "categories": [
+          "laboratory"
+        ]
+      },
+      {
+        "name": "Pression Artérielle Systolique",
+        "value": "92",
+        "unit": "mmHg",
+        "effective_date": "2026-04-12",
+        "categories": [
+          "vital-signs"
+        ]
+      }
+    ],
+    "procedures": [],
+    "encounters": [],
+    "immunizations": [],
+    "devices": [],
+    "diagnostic_reports": [],
+    "imaging_studies": [],
+    "clinical_notes": []
+  },
+  {
+    "patient_id": "MB-00016",
+    "name": "MO ALA",
+    "birthDate": "2000-02-12",
+    "gender": "male",
+    "deceasedDateTime": null,
+    "conditions": [
+      {
+        "name": "Heart Failure",
+        "clinical_status": "active",
+        "onset_date": "2026-05-10"
+      },
+      {
+        "name": "Chronic Kidney Disease Stage 3",
+        "clinical_status": "active",
+        "onset_date": "2026-06-10"
+      },
+      {
+        "name": "Atrial Fibrillation",
+        "clinical_status": "active",
+        "onset_date": "2020-02-12"
+      },
+      {
+        "name": "Type 2 Diabetes",
+        "clinical_status": "active",
+        "onset_date": "2015-03-23"
+      }
+    ],
+    "medications": [
+      {
+        "name": "Ibuprofen",
+        "code": "",
+        "status": "active",
+        "dosage_text": "400mg three times daily"
+      },
+      {
+        "name": "Warfarin",
+        "code": "",
+        "status": "active",
+        "dosage_text": "5mg daily"
+      }
+    ],
+    "allergies": [
+      {
+        "name": "aspirin",
+        "criticality": "high",
+        "reactions": [
+          "anaphylaxis"
+        ]
+      }
+    ],
+    "observations": [],
+    "procedures": [],
+    "encounters": [],
+    "immunizations": [],
+    "devices": [],
+    "diagnostic_reports": [],
+    "imaging_studies": [],
+    "clinical_notes": []
+  }
+]
